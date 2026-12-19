@@ -1,0 +1,2 @@
+# Executive summary
+Observed delivered transactions total R$15,422,461.77 across 96,478 orders. Repeat rate is 3.00%; weighted month-one cohort retention is 0.48%. Late deliveries average 2.27/5 versus 4.29/5 on time. Highest-value 20% account for 53.53% of value. Prioritize controlled second-purchase campaigns, seller SLA monitoring and targeted high-value customer outreach. These are proposed actions, not proven uplift.

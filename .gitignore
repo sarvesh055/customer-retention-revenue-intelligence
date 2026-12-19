@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Database credentials
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/raw/*.csv
+data/processed/*.csv
+*.zip
+
+# Power BI files containing imported data
+*.pbix
+*.pbi/
+*.abf
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
