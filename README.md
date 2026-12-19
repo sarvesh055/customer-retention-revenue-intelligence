@@ -28,18 +28,20 @@ Source: [Olist Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/oli
 
 ## Project Architecture
 
+
 ```mermaid
-flowchart LR
-    A[Raw CSV Data] --> B[Python ETL]
-    B --> C[Data Validation]
-    C --> D[Processed Data]
-    D --> E[MySQL Database]
-    D --> F[Customer Analytics]
-    E --> G[Business SQL Analysis]
-    F --> H[Power BI Reports]
-    D --> H
-    H --> I[Business Insights]
+graph TD
+    A["Raw CSV Data"] --> B["Python ETL"]
+    B --> C["Data Validation"]
+    C --> D["Processed Data"]
+    D --> E["MySQL Database"]
+    D --> F["Customer Analytics"]
+    E --> G["Business SQL Analysis"]
+    D --> H["Power BI Reports"]
+    F --> H
+    H --> I["Business Insights"]
 ```
+
 
 ## Key Features
 
